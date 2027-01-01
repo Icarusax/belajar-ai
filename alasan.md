@@ -1,0 +1,1 @@
+3 sekop dipilih karena pas.
